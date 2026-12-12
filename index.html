@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>خطوة Khatwa</title>
+<meta name="description" content="خطوة: باقات بأسعار ثابتة لبناء موقعك أو متجرك الإلكتروني. Khatwa: fixed-price packages to build your website or online store.">
+<meta name="theme-color" content="#061817">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body class="pg-home">
+
+<!-- ============ HEADER ============ -->
+<header class="pg-top">
+  <a class="logo" href="index.html" aria-label="Khatwa home">
+    <svg viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F766E"/><stop offset="1" stop-color="#14B8A6"/></linearGradient></defs><rect x="10" y="10" width="180" height="180" rx="45" fill="url(#lg)"/><path d="M42 146 H68 V120 H94 V94 H120 V68 H126" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="148" cy="68" r="12" fill="#F59E0B"/></svg>
+    <span class="wm">Khatwa</span>
+  </a>
+  <nav class="pg-nav" aria-label="Main">
+    <a href="index.html" class="on" data-ar="الرئيسية" data-en="Home"></a>
+    <a href="packages.html" data-ar="الباقات" data-en="Packages"></a>
+    <a href="how.html" data-ar="طريقة العمل" data-en="How it works"></a>
+    <a href="about.html" data-ar="من نحن" data-en="About"></a>
+    <a href="faq.html" data-ar="الأسئلة" data-en="FAQ"></a>
+  </nav>
+  <div class="right">
+    <button class="langbtn" id="langBtn" type="button"><span></span></button>
+    <a class="trynow" href="order.html" data-ar="اطلب الآن" data-en="Order now"></a>
+  </div>
+</header>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="home-hero">
+    <div class="scene" aria-hidden="true">
+      <div class="wall l"></div>
+      <div class="wall r"></div>
+      <div class="beam"></div>
+      <div class="floor"></div>
+      <div class="stairs-wrap">
+        <svg viewBox="0 0 1000 420" preserveAspectRatio="xMidYMax meet" focusable="false">
+          <defs>
+            <linearGradient id="stepFill" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#FFFFFF" stop-opacity=".30"/>
+              <stop offset="1" stop-color="#FFFFFF" stop-opacity=".06"/>
+            </linearGradient>
+            <linearGradient id="stepLit" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#5EEAD4" stop-opacity=".95"/>
+              <stop offset="1" stop-color="#14B8A6" stop-opacity=".55"/>
+            </linearGradient>
+            <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="10"/></filter>
+          </defs>
+          <g>
+            <rect class="step lit" x="100" y="356" width="160" height="64" rx="6"/>
+            <rect class="step lit" x="260" y="292" width="160" height="128" rx="6"/>
+            <rect class="step lit" x="420" y="228" width="160" height="192" rx="6"/>
+            <rect class="step" x="580" y="164" width="160" height="256" rx="6"/>
+            <rect class="step" x="740" y="100" width="160" height="320" rx="6"/>
+          </g>
+          <circle class="goal" cx="820" cy="64" r="15" fill="none" stroke="#F59E0B" stroke-width="4"/>
+          <g transform="translate(660 148)">
+            <circle r="26" fill="#F59E0B" filter="url(#glow)" opacity=".85"/>
+            <circle r="13" fill="#F59E0B"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="home-copy">
+      <div class="eyebrow"><span data-ar="خطوة" data-en="Khatwa"></span></div>
+      <h1 data-ar="ابدأ مشروعك أونلاين" data-en="Launch your brand online"></h1>
+      <p data-ar="مواقع ومتاجر بباقات واضحة وأسعار ثابتة. اختر الصفحة التي تريد معرفتها من الأيقونات بالأسفل، أو ابدأ بطلبك مباشرة." data-en="Websites and stores with clear packages and fixed prices. Pick the page you want from the icons below, or start your order right away."></p>
+      <div class="home-cta">
+        <a class="btn big" href="order.html" data-ar="اطلب الآن" data-en="Order now"></a>
+        <a class="btn big ghost" href="packages.html" data-ar="تصفح الباقات" data-en="View packages"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PAGES (icons) ============ -->
+  <section class="hub">
+    <div class="wrap">
+      <div class="sec-head center">
+        <div class="eyebrow"><span data-ar="تصفّح الموقع" data-en="Browse the site"></span></div>
+        <h2 data-ar="اختر أين تريد أن تذهب" data-en="Choose where you want to go"></h2>
+      </div>
+      <div class="hub-grid" id="hubGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ QUICK PACKAGES ============ -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow"><span data-ar="الباقات" data-en="Packages"></span></div>
+        <h2 data-ar="ثلاث باقات بأسعار ثابتة" data-en="Three packages, fixed prices"></h2>
+      </div>
+      <div class="mini-grid" id="miniPk"></div>
+      <div class="bundle-note">
+        <b data-ar="الباقة المتكاملة: " data-en="Bundle: "></b>
+        <span data-ar="موقع تفاعلي كامل بتصميم صفحة واحدة يروي قصة مشروعك — سعر ثابت " data-en="A full interactive single-page site that tells your brand story — fixed price "></span>
+        <strong>8,000</strong>
+        <span data-ar=" جنيه" data-en=" EGP"></span>
+        <a href="packages.html" data-ar="تفاصيل الباقات ←" data-en="Package details →"></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="index.html"><span class="wm">Khatwa</span> <span class="ar-wm">خطوة</span></a>
+    <span data-ar="مواقع ومتاجر للمشاريع الجديدة، في مصر والوطن العربي." data-en="Websites and stores for new brands, Egypt and the Arab world."></span>
+    <span>© 2026 Khatwa</span>
+  </div>
+</footer>
+
+<script src="pages.js"></script>
+</body>
+</html>

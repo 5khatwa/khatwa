@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الطلب — خطوة Khatwa</title>
+<meta name="description" content="اطلب باقتك من خطوة: اكتب بيانات مشروعك وحوّل عبر إنستا باي. Order your Khatwa package.">
+<meta name="theme-color" content="#061817">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body class="pg-order">
+
+<header class="pg-top">
+  <a class="logo" href="index.html" aria-label="Khatwa home">
+    <svg viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F766E"/><stop offset="1" stop-color="#14B8A6"/></linearGradient></defs><rect x="10" y="10" width="180" height="180" rx="45" fill="url(#lg)"/><path d="M42 146 H68 V120 H94 V94 H120 V68 H126" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="148" cy="68" r="12" fill="#F59E0B"/></svg>
+    <span class="wm">Khatwa</span>
+  </a>
+  <nav class="pg-nav" aria-label="Main">
+    <a href="index.html" data-ar="الرئيسية" data-en="Home"></a>
+    <a href="packages.html" data-ar="الباقات" data-en="Packages"></a>
+    <a href="how.html" data-ar="طريقة العمل" data-en="How it works"></a>
+    <a href="about.html" data-ar="من نحن" data-en="About"></a>
+    <a href="faq.html" data-ar="الأسئلة" data-en="FAQ"></a>
+  </nav>
+  <div class="right">
+    <button class="langbtn" id="langBtn" type="button"><span></span></button>
+    <a class="trynow on" href="order.html" data-ar="اطلب الآن" data-en="Order now"></a>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <div class="eyebrow"><span data-ar="الطلب" data-en="Order"></span></div>
+      <h1 data-ar="اطلب باقتك الآن" data-en="Place your order"></h1>
+      <p data-ar="اكتب بيانات مشروعك، حوّل المبلغ عبر إنستا باي، ثم سجّل بيانات التحويل. يصلنا طلبك على الإيميل فوراً." data-en="Fill in your project details, transfer the amount through Instapay and enter the transfer details. Your order reaches our email right away."></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="order-grid" id="orderGrid">
+        <form class="card" id="orderForm" method="POST" action="https://api.web3forms.com/submit" enctype="multipart/form-data" novalidate>
+          <!-- Web3Forms settings: every order is emailed to the address linked to this access key -->
+          <input type="hidden" name="access_key" value="17bad15e-abcd-4acf-b2fc-66f426d353cc">
+          <input type="hidden" name="subject" id="hSubject" value="طلب جديد من موقع خطوة">
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+          <input type="hidden" name="order_id" id="hOrder">
+          <input type="hidden" name="package" id="hPackage">
+          <input type="hidden" name="addons" id="hAddons">
+          <input type="hidden" name="colors" id="hColors">
+          <input type="hidden" name="payment" id="hPayment">
+          <input type="hidden" name="total_egp" id="hTotal">
+          <input type="hidden" name="paid_now_egp" id="hNow">
+          <input type="hidden" name="remaining_egp" id="hLater">
+          <input type="hidden" name="site_language" id="hLang">
+
+          <fieldset>
+            <legend data-ar="1. عنك" data-en="1. About you"></legend>
+            <div class="grid2">
+              <div class="field" id="f-name"><label for="name" data-ar="الاسم الكامل" data-en="Full name"></label><input type="text" id="name" name="name" autocomplete="name"><span class="err" aria-live="polite"></span></div>
+              <div class="field" id="f-wa"><label for="wa" data-ar="رقم الواتساب" data-en="WhatsApp number"></label><input type="tel" id="wa" name="whatsapp" inputmode="tel" autocomplete="tel" placeholder="01XXXXXXXXX"><span class="err" aria-live="polite"></span></div>
+            </div>
+            <div class="field" id="f-email" style="margin-top:12px"><label for="email" data-ar="البريد الإلكتروني" data-en="Email"></label><input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com"><span class="err" aria-live="polite"></span></div>
+          </fieldset>
+
+          <fieldset>
+            <legend data-ar="2. مشروعك" data-en="2. Your project"></legend>
+            <div class="grid2">
+              <div class="field" id="f-brand"><label for="brand" data-ar="اسم البراند" data-en="Brand name"></label><input type="text" id="brand" name="brand"><span class="err" aria-live="polite"></span></div>
+              <div class="field"><label for="ptype" data-ar="نوع المشروع" data-en="Project type"></label>
+                <select id="ptype" name="project_type">
+                  <option value="Clothing or products" data-ar="ملابس أو منتجات" data-en="Clothing or products"></option>
+                  <option value="Restaurant or cafe" data-ar="مطعم أو كافيه" data-en="Restaurant or café"></option>
+                  <option value="Services" data-ar="خدمات (عيادة، مدرب، مكتب)" data-en="Services (clinic, coach, office)"></option>
+                  <option value="Courses and education" data-ar="كورسات وتعليم" data-en="Courses and education"></option>
+                  <option value="Other" data-ar="نوع آخر" data-en="Something else"></option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend data-ar="3. الباقة" data-en="3. Package"></legend>
+            <div class="opts three" id="pkOpts"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend data-ar="4. إضافات (اختياري)" data-en="4. Add-ons (optional)"></legend>
+            <div class="checks" id="addonChecks"></div>
+          </fieldset>
+
+          <fieldset>
+            <legend data-ar="5. ألوان موقعك" data-en="5. Your site colors"></legend>
+            <div class="palettes" id="palettes"></div>
+            <div class="field" style="margin-top:12px"><label for="notes" data-ar="ملاحظات (اختياري)" data-en="Notes (optional)"></label><textarea id="notes" name="notes"></textarea></div>
+          </fieldset>
+
+          <fieldset>
+            <legend data-ar="6. الدفع" data-en="6. Payment"></legend>
+            <div class="opts two" id="payOpts" style="margin-bottom:14px"></div>
+            <div class="ipbox">
+              <div class="lbl" data-ar="حوّل عبر إنستا باي إلى:" data-en="Transfer through Instapay to:"></div>
+              <div class="ipnum"><code id="ipNumber">01117736111</code><button class="copy" type="button" id="ipCopy" data-ar="نسخ" data-en="Copy"></button></div>
+              <div class="ipdue"><span data-ar="المبلغ المطلوب تحويله الآن:" data-en="Amount to transfer now:"></span> <b id="ipDue"></b></div>
+              <ol>
+                <li data-ar="افتح تطبيق إنستا باي وأرسل المبلغ إلى الرقم أعلاه." data-en="Open the Instapay app and send the amount to the number above."></li>
+                <li id="ipStep2" data-ar="احتفظ بصورة شاشة تأكيد التحويل." data-en="Keep a screenshot of the confirmation screen."></li>
+                <li id="ipStep3" data-ar="اكتب بيانات التحويل بالأسفل ثم اضغط اطلب." data-en="Enter the transfer details below and press Order."></li>
+              </ol>
+            </div>
+            <div class="field" id="f-sender" style="margin-top:14px">
+              <label for="sender" data-ar="رقم أو اسم حساب إنستا باي الذي حوّلت منه" data-en="Instapay number or name you transferred from"></label>
+              <input type="text" id="sender" name="instapay_sender" autocomplete="off">
+              <span class="err" aria-live="polite"></span>
+            </div>
+            <div class="field" id="f-shot" style="margin-top:14px" hidden>
+              <span class="lbl-t" data-ar="صورة التحويل" data-en="Transfer screenshot"></span>
+              <label class="drop" for="shot">
+                <input type="file" id="shot" accept="image/*">
+                <span id="dropText" data-ar="اضغط لاختيار صورة التحويل" data-en="Tap to choose the screenshot"></span>
+                <small data-ar="PNG أو JPG حتى 5 ميجابايت" data-en="PNG or JPG, up to 5 MB"></small>
+                <img id="shotPrev" alt="" hidden>
+              </label>
+              <span class="err" aria-live="polite"></span>
+            </div>
+          </fieldset>
+
+          <button class="btn big" type="submit" id="submitBtn"><span data-ar="اطلب" data-en="Order"></span></button>
+          <div class="formerr" id="formErr" role="alert"></div>
+        </form>
+
+        <aside class="side" aria-label="Order summary">
+          <h3 data-ar="ملخص الطلب" data-en="Order summary"></h3>
+          <ul class="sum">
+            <li><span data-ar="الباقة" data-en="Package"></span><span id="sPkg"></span></li>
+            <li><span data-ar="الإضافات" data-en="Add-ons"></span><span id="sAdd"></span></li>
+            <li class="total"><span data-ar="الإجمالي" data-en="Total"></span><span id="sTotal"></span></li>
+            <li class="due"><span data-ar="تدفع الآن" data-en="Pay now"></span><span id="sNow"></span></li>
+            <li><span data-ar="عند التسليم" data-en="On delivery"></span><span id="sLater"></span></li>
+          </ul>
+          <div class="contact">
+            <div class="lbl-t" data-ar="لديك سؤال؟ راسلنا" data-en="Questions? Email us"></div>
+            <div class="row"><bdi id="cEmail">5khatwaaa@gmail.com</bdi><button class="copy" type="button" id="emailCopy" data-ar="نسخ" data-en="Copy"></button></div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="done" id="done" hidden></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="index.html"><span class="wm">Khatwa</span> <span class="ar-wm">خطوة</span></a>
+    <span data-ar="مواقع ومتاجر للمشاريع الجديدة، في مصر والوطن العربي." data-en="Websites and stores for new brands, Egypt and the Arab world."></span>
+    <span>© 2026 Khatwa</span>
+  </div>
+</footer>
+
+<script src="pages.js"></script>
+</body>
+</html>
